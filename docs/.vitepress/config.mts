@@ -61,6 +61,7 @@ export default defineConfig({
         collapsed: true,
         items: [
           { text: "案例库", link: "/cases/" },
+          { text: "案例：一题多做", link: "/cases/dual-model-compare" },
           { text: "共建指南", link: "/contribute" },
         ],
       },

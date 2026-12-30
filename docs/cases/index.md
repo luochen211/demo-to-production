@@ -34,3 +34,4 @@
 - [第二张证明图上传后，第一张为什么不见了？](/cases/evidence-first-debugging)：沿着数据流补证据，避免把页面现象直接叫作根因。
 - [PR 有冲突，也不代表现在就要处理](/cases/pr-rebase-timing-incident)：分清技术状态、处理时机和维护者权限。
 - [错误基线与 worktree 管理导致的系统级回退事故](/cases/worktree-baseline-incident)：现场已经混乱时，先保护脏改动，再谈恢复和清理。
+- [一题多做：什么时候值得让两个模型同时做同一条任务？](/cases/dual-model-compare)：用隔离 worktree 并行试做、同一套测试与 Diff 横向对比，再决定采纳哪一份。
